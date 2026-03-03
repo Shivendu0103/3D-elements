@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,68 +8,27 @@
     <!-- Import the Spline Viewer script as a module -->
     <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.61/build/spline-viewer.js"></script>
     <style>
-        body, html {
+        body,
+        html {
             margin: 0;
             padding: 0;
             width: 100%;
             height: 100%;
-            background-color: #111; /* Dark theme makes 3D models pop */
-            overflow: hidden; /* Prevent scrolling if the model bounds exceed slightly */
+            background-color: #000;
+            overflow: hidden;
         }
 
-        /* 
-         * Container to hold the spline viewer.
-         * You can adjust the width/height to place it anywhere on your site! 
-         */
-        #spline-container {
-            width: 100vw;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        /* Ensure the spline-viewer fills its parent container */
         spline-viewer {
             width: 100%;
             height: 100%;
-        }
-
-        /* Sample overlay text to show how to layer UI on top */
-        .overlay-text {
-            position: absolute;
-            top: 40px;
-            left: 40px;
-            color: white;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            pointer-events: none; /* allows clicks to pass through to the 3D model */
-            z-index: 10;
-        }
-
-        .overlay-text h1 {
-            margin: 0;
-            font-size: 3rem;
-            font-weight: 800;
-        }
-        
-        .overlay-text p {
-            margin: 10px 0 0 0;
-            opacity: 0.7;
-            font-size: 1.2rem;
+            display: block;
         }
     </style>
 </head>
+
 <body>
-
-    <div class="overlay-text">
-        <h1>Dynamic 3D Element</h1>
-        <p>This is powered by your Spline code.</p>
-    </div>
-
-    <div id="spline-container">
-        <!-- The custom element you provided -->
-        <spline-viewer url="https://prod.spline.design/T1QMTxfk47-Yq7f4/scene.splinecode"></spline-viewer>
-    </div>
-
+    <!-- The custom element you provided -->
+    <spline-viewer url="https://prod.spline.design/T1QMTxfk47-Yq7f4/scene.splinecode"></spline-viewer>
 </body>
+
 </html>
